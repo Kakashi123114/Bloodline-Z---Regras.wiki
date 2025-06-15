@@ -1,3 +1,5 @@
+
+![minecraft_title (2)](https://github.com/user-attachments/assets/f1e3b04c-fb0c-4abf-9f71-e1402bb04ed4)
 # 🧟‍♂️ Regras de Roleplay — Apocalipse Zombie
 
 ## ⚔️ PvP (Jogador vs Jogador)
